@@ -4,10 +4,11 @@
   <PluginAuthor>ich777</PluginAuthor>
   <Category>Productivity: Tools:System</Category>
   <Name>Intel-GPU-TOP</Name>
-  <Description>This plugin adds the tool 'intel_gpu_top' to your unRAID server and also enables your Intel iGPU from the installation of this plugin on, so no editis to the 'go' file or creation of other files are necessary.&#xD;
-To see the usage of your iGPU open up the unRAID Terminal and type in 'intel_gpu_top' (without quotes).&#xD;
-This plugin is based on parts of the Intel-GPU-Tools package and containes only 'intel_gpu_top' to monitor your iGPU usage natively in a unRAID Terminal.&#xD;
-This plugin satisfies installation prerequisites of the GPU Statistics plugin from Community Apps. With both plugins installed you can display Intel GPU utilization on the unRAID Dashboard.</Description>
+  <ExtraSearchTerms>igpu quicksync qsv i915 uhd iris core-ultra alder-lake raptor-lake arrow-lake n100 n150 n305 n5105 j4125 i5-8500 i7-8700 i5-9500 i5-10400 i5-10500 i3-12100 i5-12400 i5-12500 i5-12600k i7-12700k i9-12900k i5-13400 i5-13500 i5-13600k i7-13700k i9-13900k i5-14400 i5-14500 i5-14600k i7-14700k i9-14900k ultra-225 245k 265k 285k</ExtraSearchTerms>
+  <Description>This plugin adds the tool 'intel_gpu_top' to your Unraid server and loads Unraid's own Intel graphics driver (i915) for your Intel GPU, so no edits to the 'go' file or creation of other files are necessary.&#xD;
+To see the usage of your GPU open up the Unraid Terminal and type in 'intel_gpu_top' (without quotes).&#xD;
+This plugin satisfies installation prerequisites of the GPU Statistics plugin from Community Apps. With both plugins installed you can display Intel GPU utilization on the Unraid Dashboard.&#xD;
+The plugin contains no GPU drivers: whether a given Intel GPU works depends on your Unraid version. Supported Intel GPUs by PCI ID and kernel version: https://dgpu-docs.intel.com/devices/hardware-table.html - Intel CPUs whose model ends in F (e.g. i9-12900KF) have no integrated GPU.</Description>
   <Support>https://forums.unraid.net/topic/92865-support-ich777-nvidiadvb-kernel-helperbuilder-docker/</Support>
   <Icon>https://raw.githubusercontent.com/ich777/docker-templates/master/ich777/images/intel.png</Icon>
 </Containers>
